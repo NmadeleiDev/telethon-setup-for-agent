@@ -1,0 +1,4 @@
+- [x] Review the current README and identify where to clarify the role of `telegram_last_chats.py`
+- [x] Add a note that `telegram_last_chats.py` is a template/bootstrap script for verifying Telethon auth and creating the local session
+- [x] Document that the agent should implement task-specific Telethon logic after setup, based on the human's request
+- [x] Verify the updated README still matches the current CLI flow
